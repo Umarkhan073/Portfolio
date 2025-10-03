@@ -1,0 +1,42 @@
+🖼️ KHAN UMAR - ADD YOUR PHOTO TO PORTFOLIO
+
+FOLLOW THESE EXACT STEPS:
+
+STEP 1: SAVE YOUR PHOTO
+- Right-click on your photo (the one you just showed me)
+- Select "Save image as..." or "Save as"
+- Choose location: E:\Khan_Umar_Portfolio\
+- File name: profile.jpg
+- File type: JPEG (*.jpg)
+- Click "Save"
+
+STEP 2: CHECK THE FILE
+- Go to E:\Khan_Umar_Portfolio\ folder
+- You should see: profile.jpg
+- File size should be reasonable (under 5MB)
+
+STEP 3: REFRESH WEBSITE
+- Go back to your browser
+- Press F5 (or Ctrl+R) to refresh
+- Your photo will appear in the circular frame!
+
+ALTERNATIVE METHOD:
+1. Save your photo anywhere on computer
+2. Copy the photo file
+3. Go to E:\Khan_Umar_Portfolio\ folder
+4. Paste the photo
+5. Rename it to: profile.jpg
+6. Refresh browser (F5)
+
+WHAT WILL HAPPEN:
+- The graduation cap icon will disappear
+- Your professional photo will appear
+- It will be perfectly circular
+- Hover effect will work on your photo
+
+TROUBLESHOOTING:
+- Photo not showing? Check filename is exactly "profile.jpg"
+- Still not working? Try converting to JPG using Paint
+- Make sure photo is in same folder as index.html
+
+YOUR PHOTO LOOKS PROFESSIONAL - IT WILL LOOK GREAT ON THE WEBSITE! 🚀

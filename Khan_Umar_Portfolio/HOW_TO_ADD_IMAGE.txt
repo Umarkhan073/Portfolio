@@ -1,0 +1,33 @@
+📸 HOW TO ADD YOUR PROFILE IMAGE - Khan Umar Portfolio
+
+STEP-BY-STEP INSTRUCTIONS:
+
+1. SAVE YOUR PHOTO:
+   - Right-click on your original photo
+   - Select "Save As" or "Save Image As"
+   - Choose JPEG format (.jpg)
+   - Name it exactly: profile.jpg
+   - Save it in this folder: E:\Khan_Umar_Portfolio\
+
+2. ALTERNATIVE METHOD:
+   - Copy your photo file
+   - Paste it into E:\Khan_Umar_Portfolio\ folder
+   - Rename it to: profile.jpg
+   - Make sure it's .jpg format (not .png, .gif, etc.)
+
+3. VERIFY:
+   - The file should be named exactly: profile.jpg
+   - It should be in the same folder as index.html
+   - File size should be reasonable (under 5MB)
+
+4. REFRESH:
+   - Go back to your browser
+   - Press F5 to refresh
+   - Your photo will appear in the circular frame!
+
+TROUBLESHOOTING:
+- If image doesn't show: Check the filename is exactly "profile.jpg"
+- If still not working: Try converting to JPG format using Paint or online converter
+- The icon will show as backup until image is properly added
+
+CURRENT STATUS: Icon is showing (this is normal until you add profile.jpg)
